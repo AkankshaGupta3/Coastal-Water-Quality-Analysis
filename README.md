@@ -15,6 +15,26 @@ water quality, and pathogen forecasting along the San Diego/Tijuana coastline.
 
 ---
 
+## What This Repository Contains
+- Time series analysis of buoy, flow gauge, and meteorological data
+- Statistical correlation between environmental drivers and 
+  pathogen levels
+- Comparison of numerical model output against observational data
+- Visualization of coastal water quality patterns
+
+## Data Sources
+- ADCP (acoustic current profiler) measurements
+- Wave buoy data (CDIP)
+- River flow gauge data
+- Meteorological station data
+- ddPCR enterococcus measurements at beach monitoring stations
+
+## Tools & Methods
+- Python (NumPy, xarray, Pandas, Matplotlib, SciPy)
+- MATLAB
+- Statistical modeling and correlation analysis
+- Large-scale netCDF dataset processing
+
 ## Contents
 
 ### `radiation_stress.py`
